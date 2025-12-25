@@ -1,0 +1,138 @@
+.admin-wrapper {
+  display: flex;
+  min-height: 100vh;
+  background: #f4f6f9;
+  font-family: "Inter", sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background: #0f172a;
+  color: #fff;
+  padding: 20px;
+}
+
+.brand {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.sidebar li:hover {
+  background: #1e293b;
+}
+
+/* Main */
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+.topbar {
+  margin-bottom: 20px;
+}
+
+/* Cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.card {
+  padding: 16px;
+  border-radius: 10px;
+  color: #fff;
+}
+
+.card.blue { background: #2563eb; }
+.card.green { background: #16a34a; }
+.card.yellow { background: #f59e0b; }
+.card.red { background: #dc2626; }
+
+/* Panel */
+.panel {
+  background: #fff;
+  padding: 16px;
+  border-radius: 12px;
+}
+
+/* Table */
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 900px;
+}
+
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+  vertical-align: top;
+}
+
+/* Badge */
+.badge {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  color: #fff;
+  font-weight: 600;
+}
+
+.badge.new { background: #2563eb; }
+.badge.in_transit { background: #f59e0b; }
+.badge.delivered { background: #16a34a; }
+.badge.failed { background: #dc2626; }
+
+/* Actions */
+.actions button {
+  margin-right: 6px;
+  padding: 4px 8px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.actions button:hover {
+  opacity: 0.8;
+}
+
+/* Customer */
+.customer small {
+  display: block;
+  color: #6b7280;
+  font-size: 12px;
+}
+
+/* Map */
+.map {
+  width: 200px;
+  height: 120px;
+  border: none;
+  border-radius: 8px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+}
